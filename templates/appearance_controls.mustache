@@ -1,0 +1,24 @@
+{{!
+    @template format_picturecards/appearance_controls
+    Progressive enhancement for a core Moodle form; native fields remain the source of truth.
+    Example context (json): {"cmid": 1, "colours": [], "title": "Activity", "defaulticon": "example.png"}
+}}
+<div class="format-picturecards-appearance-controls" data-picturecards-form="{{cmid}}">
+    <div class="format-picturecards-preview" aria-hidden="true">
+        <img class="format-picturecards-preview-image" src="{{#imageurl}}{{imageurl}}{{/imageurl}}{{^imageurl}}data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=={{/imageurl}}" data-image-present="{{#imageurl}}1{{/imageurl}}" alt="" {{^imageurl}}hidden{{/imageurl}}>
+        <img class="format-picturecards-preview-default" src="{{defaulticon}}" alt="">
+        <i class="format-picturecards-preview-icon" hidden></i>
+        <span class="format-picturecards-focuspoint" hidden></span>
+    </div>
+    <p class="format-picturecards-focushelp">{{#str}}focusinstructions, format_picturecards{{/str}}</p>
+    <div class="format-picturecards-icon-picker" hidden>
+        <div class="format-picturecards-swatch-options" role="group" aria-label="{{#str}}backgroundcolour, format_picturecards{{/str}}">
+            {{#colours}}
+                <button type="button" class="format-picturecards-colour-{{key}}" data-picturecards-colour="{{key}}"
+                        title="{{name}}" aria-label="{{name}}" aria-pressed="false"></button>
+            {{/colours}}
+        </div>
+    </div>
+    <p class="format-picturecards-defaulthelp" hidden>{{#str}}defaultinstructions, format_picturecards{{/str}}</p>
+    <p class="format-picturecards-scope">{{#str}}thisitemonly, format_picturecards{{/str}}</p>
+</div>
