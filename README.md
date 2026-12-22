@@ -1,6 +1,6 @@
 # PictureCards course format
 
-PictureCards (`format_picturecards`) is a free topic-based course format. The course page shows a banner, topic cards, and activity cards. Editing teachers choose a picture or a built-in icon for each topic, and Moodle's icon, a built-in icon, or an uploaded image for each activity. Original course format; not a fork of Tiles.
+PictureCards is a free Moodle course format that presents topics and activities as cards. Add pictures or icons, choose a colour palette, and set the course to Tiles or List view.
 
 **Maintainer:** GENESTIAL  
 **Email:** admin@genestial.com  
@@ -8,7 +8,7 @@ PictureCards (`format_picturecards`) is a free topic-based course format. The co
 
 Copyright © 2026 GENESTIAL. Free software under GNU GPL v3 or later; see [LICENSE](LICENSE). There is no paid tier, premium upgrade, or provider-operated service.
 
-Project documentation and support: https://github.com/genestial/moodle-format_picturecards. Plugin source is distributed in the installable ZIP. GENESTIAL maintains this plugin. Report bugs and feature requests through the [issue tracker](https://github.com/genestial/moodle-format_picturecards/issues). For suspected security vulnerabilities, follow the private reporting instructions in [SECURITY.md](SECURITY.md).
+The source code for `format_picturecards` is available in this repository and in the installable ZIP. GENESTIAL maintains this plugin. Report bugs and feature requests through the [issue tracker](https://github.com/genestial/moodle-format_picturecards/issues). For suspected security vulnerabilities, follow the private reporting instructions in [SECURITY.md](SECURITY.md).
 
 ## Compatibility
 
@@ -26,6 +26,10 @@ No Composer or npm commands are required on the receiving site.
 ## Using the format
 
 The course page displays a banner using the course title and **Course settings → Course image**. In the course format settings, enable **Show course description in banner** to include the course description, or disable **Use custom course header** to use the theme's normal course heading. Enable **Hide General when empty** to hide General when it has no summary content or activities; it remains available in editing mode. The General section follows the banner; its activities appear as compact pills. Tiles shows topics as cards; open a topic card to see its activity tiles. List shows full sections and their activities. Editing mode keeps full sections visible for Moodle's course editor. In a one-section-per-page course, previous and next topic links appear below the activity cards and skip topics the learner cannot open.
+
+### Topic labels
+
+In the course format settings, use **Show topic number label** to show or hide labels such as **Topic 1**. Set **Topic label word** to a word such as **Week** to display labels like **Week 1**. Leave it blank to use **Topic**.
 
 ### Palettes
 
