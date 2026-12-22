@@ -12,7 +12,7 @@ The source code for `format_picturecards` is available in this repository and in
 
 ## Compatibility
 
-PictureCards 1.0.0 supports Moodle **4.5 through 5.3**. Moodle 5.0 no longer receives security updates; use a maintained Moodle version where possible. No extra plugins, paid services, API keys, external fonts, or administrator build steps. Browser use only; Moodle App support is not claimed. Boost is the tested theme.
+PictureCards supports Moodle **4.5 through 5.3**. Moodle 5.0 no longer receives security updates; use a maintained Moodle version where possible. No extra plugins, paid services, API keys, external fonts, or administrator build steps. Browser use only; Moodle App support is not claimed. Boost is the tested theme.
 
 ## Install
 

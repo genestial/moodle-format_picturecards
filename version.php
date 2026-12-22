@@ -24,9 +24,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026110900;
+$plugin->version   = 2026122100;
 $plugin->requires  = 2024100700;
 $plugin->component = 'format_picturecards';
 $plugin->supported = [405, 503];
-$plugin->release   = '1.0.0';
+$plugin->release   = '1.0.1';
 $plugin->maturity  = MATURITY_STABLE;

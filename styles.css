@@ -475,6 +475,9 @@ body#page-course-view-picturecards:has(.format-picturecards-course-hero) #page.d
     align-items: center;
     overflow: hidden;
 }
+.format-picturecards .format-picturecards-media.activityiconcontainer.format-picturecards-media-image {
+    padding: 0;
+}
 .format-picturecards .format-picturecards-media .activityicon {
     width: 60px;
     height: 60px;

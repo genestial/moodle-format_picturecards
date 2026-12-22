@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Fix uploaded activity images leaving a padded gap around the edges of cards.
+
 ## 1.0.0
 
 - Build `2026110900`: move exact horizontal and vertical crop-focus fields directly beneath the image preview and explain the percentage directions.
